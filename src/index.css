@@ -1,0 +1,48 @@
+:root {
+  --bg: #f4f4f2;
+  --bg-elevated: #ffffff;
+  --ink: #101012;
+  --muted: #6b6b73;
+  --line: #d9d9d6;
+  --line-strong: #101012;
+  --accent: #ff4d00;
+  --accent-soft: color-mix(in oklab, var(--accent) 12%, transparent);
+  --mono: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --sans: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  color-scheme: light;
+  font-family: var(--sans);
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+::selection {
+  background: var(--accent);
+  color: #fff;
+}
